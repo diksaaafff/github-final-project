@@ -1,8 +1,8 @@
-$ curl -s https://api.github.com/repos/ahmadhelmiafandi/mcino-Introduction-to-Git-and-GitHub/pulls?state=all | grep -E "title|state|html_url|base|label"
-      "html_url": "https://github.com/ahmadhelmiafandi/mcino-Introduction-to-Git-and-GitHub/pull/1",
+$ curl -s https://api.github.com/repos/diksaaafff/github-final-project/pulls?state=all | grep -E "title|state|html_url|base|label"
+      "html_url": "https://github.com/diksaaafff/github-final-project/pull/1",
       "state": "open",
       "title": "Fix typo in simple-interest.sh",
-      "label": "ahmadhelmiafandi:main",
+      "label": "diksaaafff:main",
       "base": {
         "label": "ibm-developer-skills-network:main",
         "repo": {

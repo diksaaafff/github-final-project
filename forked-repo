@@ -1,5 +1,5 @@
-$ curl -s https://api.github.com/repos/ahmadhelmiafandi/mcino-Introduction-to-Git-and-GitHub | grep -E "full_name|fork\":|source\":|parent\":"
-  "full_name": "ahmadhelmiafandi/mcino-Introduction-to-Git-and-GitHub",
+$ curl -s https://api.github.com/repos/diksaaafff/github-final-project | grep -E "full_name|fork\":|source\":|parent\":"
+  "full_name": "diksaaafff/github-final-project",
   "fork": true,
   "parent": {
     "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
